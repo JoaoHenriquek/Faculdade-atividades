@@ -1,0 +1,17 @@
+{
+  "name": "serena",
+  "version": "1.0.0",
+  "description": "Painel responsivo de controle de gastos com HTML, CSS e Tailwind CSS",
+  "scripts": {
+    "build": "tailwindcss -i ./src/styles.css -o ./styles.css --minify",
+    "dev": "tailwindcss -i ./src/styles.css -o ./styles.css --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
